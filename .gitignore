@@ -1,0 +1,64 @@
+*.log
+.DS_Store
+.phpactor.json
+.phpunit.result.cache
+/coverage/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Environment files and local server settings
+.env
+.env.*
+!/.env.example
+!/.env.testing.example
+!/.env.production.example
+/php.ini
+/mysql.cnf
+/my.ini
+
+# Database exports and backups
+*.sql
+*.sql.gz
+*.sql.zip
+*.dump
+*.sqlite*
+*.db
+/backups/
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+service-account*.json
+
+# Deployment archives
+/*.zip
+/*.rar
+/*.7z
+/*.tar
+/*.tar.gz
+
+# Temporary files and editor backups
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
